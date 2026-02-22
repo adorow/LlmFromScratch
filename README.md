@@ -1,0 +1,2 @@
+# LlmFromScratch
+Notes and code 
