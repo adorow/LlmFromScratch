@@ -205,3 +205,10 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Files created by running the scripts in this project
+*.pth
+*.pdf
+/sms_spam_collection
+sms_spam_collection.zip
+instruction-data-with-response*
